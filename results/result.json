@@ -1,0 +1,17 @@
+{
+ "name": "ssl_ibot",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.7622,
+ "chance": 0.5374,
+ "first10_loss": 12.95255,
+ "last10_loss": 3.85103,
+ "gpu_h": 0.217,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 14:48",
+ "notes": "iBOT (Zhou et al. 2022): EMA teacher, two global crops, [CLS] self-distillation across views + masked patch self-distillation (shared head, 1024 prototypes, teacher centring, temperatures 0.04 / 0.1). Workshop: no multi-crop local views; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
